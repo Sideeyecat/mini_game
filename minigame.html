@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h1>Rock Paper Scissors</h1>
+
+  <button onclick="play('rock')">Rock</button>
+  <button onclick="play('paper')">Paper</button>
+  <button onclick="play('scissors')">Scissors</button>
+
+  <h1 id="result">Pick one!</h1>
+
+  <script>
+    function play(userChoice) {
+      let choices = ["rock", "paper", "scissors"];
+      let randomIndex = Math.floor(Math.random() * 3);
+      let computerChoice = choices[randomIndex];
+
+      let text = "";
+
+      if (userChoice === computerChoice) {
+        text = "Tie! Both picked " + userChoice;
+      } else if (
+        (userChoice === "rock" && computerChoice === "scissors") ||
+        (userChoice === "paper" && computerChoice === "rock") ||
+        (userChoice === "scissors" && computerChoice === "paper")
+      ) {
+        text = "You win! Computer picked " + computerChoice;
+      } else {
+        text = "You lose! Computer picked " + computerChoice;
+      }
+
+      document.getElementById("result").innerText = text;
+    }
+  </script>
+</body>
+</html>
