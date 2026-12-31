@@ -1,0 +1,27 @@
+PROJECT REPORT
+ROCK PAPER SCISSORS GAME
+1. Introduction
+Rock Paper Scissors is a simple interactive game developed using HTML and JavaScript. The user plays against the computer by selecting one of three options: Rock, Paper, or Scissors.
+2. Objective
+The objective of this project is to create a basic browser-based game and understand how HTML elements and JavaScript functions can work together to provide user interaction.
+3. Software Requirements
+    • A computer or laptop
+    • A modern web browser
+    • A text editor (optional, for viewing or editing the code)
+4. Technologies Used
+HTML is used to create the page heading, three choice buttons, and the area where the result is shown. JavaScript is used to generate the computer's random choice, apply the game rules, and update the result.
+5. Working of the Project
+    1. The webpage displays three buttons: Rock, Paper, and Scissors.
+    2. When the user clicks a button, the play() function is called with the selected choice.
+    3. The computer randomly selects one choice from the same three options.
+    4. The program compares both choices using conditional statements.
+    5. The result is displayed as a win, loss, or tie.
+6. Rules of the Game
+    • Rock defeats Scissors.
+    • Scissors defeats Paper.
+    • Paper defeats Rock.
+    • If both players select the same option, the result is a tie.
+7. Conclusion
+The Rock Paper Scissors project demonstrates the basic use of HTML and JavaScript to build an interactive webpage. It uses buttons, a JavaScript function, an array, random number generation, conditional statements, and DOM manipulation to run the game and display the result.
+8. Future Improvements
+The project can be improved by adding a score counter, a reset button, improved CSS styling, and a record of previous rounds.
