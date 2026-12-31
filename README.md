@@ -29,7 +29,7 @@ How to Run
 
 OR 
 
-vist out website :) 
+vist our website :) 
 
 https://sideeyecat.github.io/mini_game/
 
